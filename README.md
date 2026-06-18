@@ -1,0 +1,8 @@
+- Each car has its unique id
+- User can select one of 3 types of cars:
+  - SUV
+  - Sedan
+  - VAN
+- User can specify dates of reservation (start date & number of days)
+- A car of specified type will be randomly assigned
+- A single car can have multiple reservations that don't overlap in time

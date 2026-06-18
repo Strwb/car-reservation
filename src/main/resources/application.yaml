@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: car-reservation
+
+cars:
+  sedans: 3
+  suvs: 2
+  vans: 2
